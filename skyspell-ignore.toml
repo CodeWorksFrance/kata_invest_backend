@@ -1,0 +1,29 @@
+patterns = ["*.lock"]
+project = [
+    "cors",
+    "cov",
+    "djlint",
+    "ipython",
+    "isort",
+    "mb",
+    "sql",
+    "werkzeug",
+]
+
+[paths]
+"invest/templates/base.html" = [
+    "Anm",
+    "Dgp",
+    "EVSTQN",
+    "Fspd",
+    "JL",
+    "Nao",
+    "Sj",
+    "Tw",
+    "Vohhpuu",
+    "Yz",
+    "azpr",
+    "ztc",
+]
+
+[skipped]

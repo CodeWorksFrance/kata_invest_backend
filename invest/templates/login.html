@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block contents %}
+  <h1>Please sign in</h1>
+  <form id="form-login" method="post">
+    <div class="mb-3">
+      <label for="input-login" class="form-label">Login</label>
+      <input name="username" class="form-control" id="input-login" required />
+    </div>
+    <div class="mb-3">
+      <label for="input-password" class="form-label">Password</label>
+      <input name="password"
+             type="password"
+             class="form-control"
+             id="input-password"
+             required />
+    </div>
+    <button id="button-submit" type="submit" class="btn btn-primary">Submit</button>
+    {% if error %}<div class="alert alert-secondary" role="alert">Error: {{ error }}</div>{% endif %}
+  </form>
+{% endblock %}

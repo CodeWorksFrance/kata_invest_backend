@@ -1,0 +1,22 @@
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: white;
+}
+
+form,
+table {
+  max-width: 50%;
+}
+
+.alert {
+  margin: 2rem;
+}
+
+nav,
+h1,
+h2,
+p {
+  margin-top: 3rem;
+  margin-bottom: 3rem;
+}
